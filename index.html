@@ -5,199 +5,150 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <title>Thu Nguyen — Senior Security Architect</title>
-  <meta name="description" content="Thu Nguyen — Senior Security Architect with 10+ years in financial-services security, security architecture, application security and DevSecOps.">
-  <meta property="og:title" content="Thu Nguyen — Senior Security Architect">
-  <meta property="og:description" content="10+ years in financial-services security, security architecture, application security and DevSecOps.">
-  <meta property="og:type" content="profile">
+  <title>Thu Nguyen — Security Architect</title>
+  <meta name="description" content="Thu Nguyen — security architect for banking and trading platforms. Selected work in security architecture, DevSecOps and resilience.">
+  <meta property="og:title" content="Thu Nguyen — Security Architect">
+  <meta property="og:description" content="Security architecture for banking and trading platforms. Selected work and case studies.">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://noobfromvn.github.io/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="hero">
+  <nav class="topbar" aria-label="Main">
     <div class="wrap">
-      <p class="eyebrow">~/thund $ whoami</p>
-      <h1>Thu Nguyen</h1>
-      <p class="role">Senior Security Architect · SHB</p>
-      <p class="tagline">Security Architecture · Application Security · DevSecOps · Cloud Security · Governance</p>
-      <ul class="contact">
-        <li><span class="k">loc</span> Hanoi, Vietnam</li>
-        <li><span class="k">mail</span> <a href="mailto:thund2@outlook.com.vn">thund2@outlook.com.vn</a></li>
-        <li><span class="k">in</span> <a href="https://www.linkedin.com/in/thund" rel="noopener noreferrer">linkedin.com/in/thund</a></li>
-        <li><span class="k">gh</span> <a href="https://github.com/noobfromvn" rel="noopener noreferrer">github.com/noobfromvn</a></li>
-      </ul>
-    </div>
-  </header>
-
-  <nav class="toc" aria-label="Sections">
-    <div class="wrap">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#highlights">Highlights</a>
-      <a href="#skills">Skills</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#education">Education</a>
+      <a class="brand" href="/">thund<span>_</span></a>
+      <div class="links">
+        <a href="#work">Work</a>
+        <a href="#approach">Approach</a>
+        <a href="#more">Projects &amp; talks</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
     </div>
   </nav>
 
-  <main id="main" class="wrap">
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">~/thund $ whoami</p>
+      <h1>I design security into banking and trading platforms.</h1>
+      <p class="lede">I'm Thu Nguyen, a security architect in Hanoi. For more than 10 years I've worked across the security lifecycle, from breaking systems as a pentester to designing the controls, pipelines and governance that keep financial platforms safe at scale.</p>
+      <p class="cta">
+        <a class="btn" href="#work">See selected work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </p>
+    </div>
+  </header>
 
-    <section id="about">
-      <h2><span class="n">01</span> About</h2>
-      <p>Information security professional with <strong>10+ years</strong> across financial services, cybersecurity consulting, application security and security architecture. I help organisations build security in from the start — turning business and regulatory requirements into secure designs, practical controls and engineering practices that teams can actually run.</p>
-      <p>My background spans offensive security (penetration testing, code review), secure design and threat modelling, DevSecOps in Agile delivery, cloud and hybrid security, and security governance aligned with Vietnamese financial-sector expectations and international standards (ISO 27001, NIST, OWASP, CIS).</p>
-    </section>
+  <main id="main">
 
-    <section id="experience">
-      <h2><span class="n">02</span> Experience</h2>
+    <section id="work" class="wrap">
+      <h2><span class="n">01</span> Selected work</h2>
+      <p class="section-lede">Case studies are anonymised. They describe the problem, the approach and what I learned, not any organisation's internal setup.</p>
 
-      <article class="job">
-        <div class="job-head">
-          <h3>Senior Security Architect</h3>
-          <span class="when">[start date] – Present</span>
+      <div class="work-grid">
+        <a class="work-card" href="/work/devsecops-ssdlc/">
+          <p class="meta">DevSecOps · SSDLC</p>
+          <h3>Making security a default step in every release</h3>
+          <p>An organisation-wide security testing framework built into CI/CD for Agile teams in a regulated securities business.</p>
+          <span class="more">Read case study →</span>
+        </a>
+        <div class="work-card soon">
+          <p class="meta">Architecture review · Trading</p>
+          <h3>Securing a next-generation low-latency trading core</h3>
+          <p>Threat modelling and defence-in-depth for a platform where every millisecond matters.</p>
+          <span class="more">Coming soon</span>
         </div>
-        <p class="org">SHB · Hanoi</p>
-        <ul>
-          <li>Shape security architecture for banking platforms and digital services.</li>
-          <li>Define security requirements and review solution designs across the delivery lifecycle.</li>
-          <li>Develop security standards, reference patterns and guidance for technology teams.</li>
-        </ul>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <h3>Security Expert</h3>
-          <span class="when">Oct 2024 – [end date]</span>
+        <div class="work-card soon">
+          <p class="meta">Resilience · Anti-DDoS</p>
+          <h3>Keeping online trading up under attack</h3>
+          <p>A layered, hybrid DDoS protection design with response playbooks for service continuity.</p>
+          <span class="more">Coming soon</span>
         </div>
-        <p class="org">VPBank Securities · Hanoi</p>
-        <ul>
-          <li>Defined security requirements and reviewed designs for business-critical financial systems.</li>
-          <li>Led security assessments and architecture reviews with practical remediation guidance.</li>
-          <li>Designed security controls for hybrid multi-cloud environments.</li>
-          <li>Applied AI-assisted automation to security assessment, reporting and compliance workflows.</li>
-        </ul>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <h3>Security Expert / Security Architecture Lead</h3>
-          <span class="when">Jun 2019 – Oct 2024</span>
-        </div>
-        <p class="org">SSI Securities · Hanoi</p>
-        <ul>
-          <li>Embedded security from requirements and design through release for trading and customer-facing platforms.</li>
-          <li>Led threat modelling, secure architecture and code reviews, and security testing.</li>
-          <li>Built DevSecOps practices and secure coding standards for Agile delivery teams.</li>
-          <li>Member of the SWAT team supporting incident handling and resilience for critical systems (2021 – 2024).</li>
-        </ul>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <h3>Information Security Specialist</h3>
-          <span class="when">May 2018 – Jul 2019</span>
-        </div>
-        <p class="org">Episerver · Hanoi</p>
-        <ul>
-          <li>Integrated application security testing into CI/CD; delivered threat models and secure coding guidance.</li>
-        </ul>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <h3>Senior Penetration Tester</h3>
-          <span class="when">Mar 2016 – May 2018</span>
-        </div>
-        <p class="org">VCCorp · Hanoi</p>
-        <ul>
-          <li>Penetration testing of web, API, infrastructure and cloud services; built a malware-scanning service for upload systems.</li>
-        </ul>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <h3>Junior Penetration Tester</h3>
-          <span class="when">Feb 2015 – Feb 2016</span>
-        </div>
-        <p class="org">Viettel Cyber Security · Hanoi</p>
-        <ul>
-          <li>Web, network and infrastructure penetration testing engagements.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section id="highlights">
-      <h2><span class="n">03</span> Selected highlights</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Enterprise DevSecOps &amp; SSDLC</h3>
-          <p>Designed an organisation-wide security testing framework for CI/CD, with release criteria, secure coding standards and reusable pipeline templates.</p>
-        </div>
-        <div class="card">
-          <h3>Core trading platform security</h3>
-          <p>Led security architecture review for a next-generation, low-latency trading platform using threat modelling and defence-in-depth.</p>
-        </div>
-        <div class="card">
-          <h3>Hybrid Anti-DDoS architecture</h3>
-          <p>Designed layered DDoS protection for large-scale online trading services, with response playbooks for service continuity.</p>
-        </div>
-        <div class="card">
-          <h3>Cloud security governance</h3>
-          <p>Built security governance and guardrails for cloud workloads in a regulated financial environment.</p>
+        <div class="work-card soon">
+          <p class="meta">Cloud · Governance</p>
+          <h3>Guardrails for cloud in a regulated environment</h3>
+          <p>Identity, isolation and logging guardrails that let teams move fast without drifting out of compliance.</p>
+          <span class="more">Coming soon</span>
         </div>
       </div>
     </section>
 
-    <section id="skills">
-      <h2><span class="n">04</span> Skills</h2>
-      <dl class="skills">
-        <dt>Architecture &amp; Design</dt>
-        <dd>Security requirements, secure design, threat modelling, architecture review, defence-in-depth, Zero Trust principles</dd>
-        <dt>AppSec &amp; Offensive</dt>
-        <dd>Web/API penetration testing, infrastructure assessment, source code review, SAST/DAST/IAST, OWASP Top 10</dd>
-        <dt>DevSecOps</dt>
-        <dd>SSDLC in Agile, CI/CD security, dependency &amp; secrets scanning, container security</dd>
-        <dt>Cloud &amp; Infrastructure</dt>
-        <dd>Hybrid multi-cloud, Kubernetes, Linux, IAM, network segmentation, CDN/WAF/Anti-DDoS</dd>
-        <dt>Governance &amp; Compliance</dt>
-        <dd>Policies, standards &amp; baselines, risk assessment, ISO 27001, NIST, CIS Controls, financial-sector compliance</dd>
-        <dt>AI &amp; Automation</dt>
-        <dd>AI-assisted triage and reporting, compliance evidence automation, Python automation, API integration</dd>
-        <dt>Languages</dt>
-        <dd>Python, Go, Shell, C#/.NET, Java, PHP, Node.js</dd>
-      </dl>
+    <section id="approach" class="band">
+      <div class="wrap">
+        <h2><span class="n">02</span> How I work</h2>
+        <div class="principles">
+          <div>
+            <h3>Start at the design</h3>
+            <p>Security problems are cheapest to fix before the first line of code. I join early and turn business and regulatory needs into concrete security requirements.</p>
+          </div>
+          <div>
+            <h3>Think like the attacker</h3>
+            <p>Years of penetration testing taught me to design with real attack paths in mind, not checklists alone.</p>
+          </div>
+          <div>
+            <h3>Make the secure path the easy path</h3>
+            <p>Standards, templates and automation that engineers want to use do more than any policy document.</p>
+          </div>
+          <div>
+            <h3>Automate the boring parts</h3>
+            <p>I use scripting and AI-assisted workflows for triage, evidence collection and reporting, so people can spend their time on judgement.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="certifications">
-      <h2><span class="n">05</span> Certifications &amp; recognition</h2>
-      <ul class="tags">
-        <li>OSWE</li>
-        <li>OSCP</li>
-        <li>Certified DevSecOps Professional</li>
-        <li>Imperva Web Application Security</li>
-        <li>MCITP</li>
-        <li>CCNA</li>
-      </ul>
-      <ul class="plain">
-        <li>Aerospike Bug Bounty recognition</li>
-        <li>Speaker — Vietnam Web Summit 2016</li>
-        <li>2nd Prize — Student with Information Security Competition 2014–2015</li>
+    <section id="more" class="wrap">
+      <h2><span class="n">03</span> Projects &amp; talks</h2>
+      <ul class="list">
+        <li>
+          <span class="tag">Research</span>
+          <div><strong>Bug bounty: Aerospike</strong><p>Recognised for responsibly disclosing a vulnerability.</p></div>
+        </li>
+        <li>
+          <span class="tag">Talk</span>
+          <div><strong>Speaker, Vietnam Web Summit 2016</strong><p>Web security talk for the developer community.</p></div>
+        </li>
+        <li>
+          <span class="tag">Build</span>
+          <div><strong>Malware scanning for upload pipelines</strong><p>Designed and ran a cloud antivirus service that scanned files uploaded to a high-traffic CDN.</p></div>
+        </li>
+        <li>
+          <span class="tag">Build</span>
+          <div><strong>AI-assisted security automation</strong><p>Workflows for vulnerability triage, control mapping and report drafting.</p></div>
+        </li>
       </ul>
     </section>
 
-    <section id="education">
-      <h2><span class="n">06</span> Education &amp; languages</h2>
-      <p><strong>Engineer of Information Security</strong> — Academy of Cryptography Techniques, 2011 – 2016</p>
-      <p>Vietnamese (native) · English (professional working proficiency)</p>
+    <section id="about" class="wrap">
+      <h2><span class="n">04</span> About</h2>
+      <div class="about">
+        <div>
+          <p>I'm currently a <strong>Senior Security Architect at SHB</strong>. Before that I worked in security roles at securities firms, a global software company and Vietnam's cybersecurity sector, and I started out as a penetration tester.</p>
+          <p>I studied Information Security at the Academy of Cryptography Techniques. Outside work I like building small tools and experimenting with AI agents.</p>
+        </div>
+        <ul class="tags">
+          <li>OSWE</li><li>OSCP</li><li>CDP</li><li>CCNA</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap">
+      <h2><span class="n">05</span> Contact</h2>
+      <p class="section-lede">Open to conversations about security architecture, DevSecOps and speaking.</p>
+      <ul class="contact-list">
+        <li><span class="k">mail</span> <a href="mailto:thund2@outlook.com.vn">thund2@outlook.com.vn</a></li>
+        <li><span class="k">in</span> <a href="https://www.linkedin.com/in/thund" rel="noopener noreferrer">linkedin.com/in/thund</a></li>
+        <li><span class="k">gh</span> <a href="https://github.com/noobfromvn" rel="noopener noreferrer">github.com/noobfromvn</a></li>
+      </ul>
     </section>
 
   </main>
 
   <footer class="wrap foot">
-    <p>© 2026 Thu Nguyen · Static page, no trackers, no third-party scripts.</p>
+    <p>© 2026 Thu Nguyen · Static site, no trackers, no third-party scripts.</p>
   </footer>
 </body>
 </html>

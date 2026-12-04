@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Making security a default step in every release — Thu Nguyen</title>
+  <meta name="description" content="Case study: an organisation-wide DevSecOps and SSDLC framework for Agile teams in a regulated securities business.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="topbar" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="/">thund<span>_</span></a>
+      <div class="links">
+        <a href="/#work">Work</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero case-hero">
+    <div class="wrap">
+      <p class="eyebrow"><a href="/#work">← Selected work</a></p>
+      <p class="meta">Case study · DevSecOps · SSDLC</p>
+      <h1>Making security a default step in every release</h1>
+      <dl class="facts">
+        <div><dt>Context</dt><dd>Regulated securities business, many Agile teams</dd></div>
+        <div><dt>My role</dt><dd>Security architecture lead</dd></div>
+        <div><dt>Scope</dt><dd>Standards, pipelines, release criteria, enablement</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <main id="main" class="wrap prose">
+
+    <section>
+      <h2>The challenge</h2>
+      <p>Delivery teams shipped often, but security testing happened late and by hand, close to go-live. Findings arrived when they were most expensive to fix. Each team handled vulnerabilities differently, and there was no shared definition of "secure enough to release".</p>
+      <p>In a regulated financial business, that gap is a delivery risk and a compliance risk at the same time.</p>
+    </section>
+
+    <section>
+      <h2>The approach</h2>
+      <p>The goal was not to add a security gate at the end. It was to make security checks a normal, automatic part of how every team already builds and ships software.</p>
+
+      <figure class="diagram">
+        <svg viewBox="0 0 760 250" role="img" aria-labelledby="dtitle dsc">
+          <title id="dtitle">Security checks across the delivery pipeline</title>
+          <desc id="dsc">Five pipeline stages, Plan, Code, Build, Test and Release, each with its own security activities, all feeding a shared vulnerability workflow.</desc>
+          <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">
+            <g fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5">
+              <rect x="10" y="20" width="132" height="44" rx="8"/>
+              <rect x="162" y="20" width="132" height="44" rx="8"/>
+              <rect x="314" y="20" width="132" height="44" rx="8"/>
+              <rect x="466" y="20" width="132" height="44" rx="8"/>
+              <rect x="618" y="20" width="132" height="44" rx="8"/>
+              <path d="M142 42h20M294 42h20M446 42h20M598 42h20"/>
+            </g>
+            <g fill="currentColor" font-weight="700" text-anchor="middle">
+              <text x="76" y="47">Plan</text>
+              <text x="228" y="47">Code</text>
+              <text x="380" y="47">Build</text>
+              <text x="532" y="47">Test</text>
+              <text x="684" y="47">Release</text>
+            </g>
+            <g fill="#0f7b6c" text-anchor="middle" font-size="11">
+              <text x="76" y="92">Security reqs</text>
+              <text x="76" y="110">Threat model</text>
+              <text x="228" y="92">Secure coding</text>
+              <text x="228" y="110">Secrets scan</text>
+              <text x="380" y="92">SAST</text>
+              <text x="380" y="110">Dependency scan</text>
+              <text x="380" y="128">Container scan</text>
+              <text x="532" y="92">DAST</text>
+              <text x="532" y="110">Manual review</text>
+              <text x="684" y="92">Release criteria</text>
+              <text x="684" y="110">Sign-off</text>
+            </g>
+            <g fill="none" stroke="#0f7b6c" stroke-opacity="0.6" stroke-dasharray="4 4">
+              <path d="M76 120v70M228 120v70M380 138v52M532 120v70M684 120v70"/>
+            </g>
+            <rect x="10" y="190" width="740" height="44" rx="8" fill="#0f7b6c" fill-opacity="0.12" stroke="#0f7b6c" stroke-opacity="0.6"/>
+            <text x="380" y="217" text-anchor="middle" fill="currentColor">Shared vulnerability workflow · triage → fix → verify → track</text>
+          </g>
+        </svg>
+        <figcaption>Security activities mapped to each pipeline stage, all feeding one vulnerability workflow. Simplified and generic.</figcaption>
+      </figure>
+
+      <h3>1. Shared standards first</h3>
+      <p>I wrote secure coding standards and a clear set of security release criteria with engineering leads. Agreeing on what "done" means came before choosing any tooling.</p>
+
+      <h3>2. Reusable pipeline templates</h3>
+      <p>Automated checks (static analysis, dependency, secrets and container scanning) were packaged as templates that teams could adopt with minimal effort. Teams got security by default rather than by request.</p>
+
+      <h3>3. One way to handle findings</h3>
+      <p>A single workflow for triage, ownership, fixing and verification replaced ad hoc spreadsheets. It also gave risk and compliance stakeholders a consistent picture.</p>
+
+      <h3>4. Enablement, not enforcement</h3>
+      <p>Secure coding workshops and practical checklists helped developers understand the "why", so findings dropped at the source instead of only being caught later.</p>
+    </section>
+
+    <section>
+      <h2>Outcome</h2>
+      <ul>
+        <li>Vulnerabilities in code and dependencies caught much earlier, before production release.</li>
+        <li>A consistent, auditable release standard across teams.</li>
+        <li>Security moved from a late-stage bottleneck to a routine part of delivery.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What I learned</h2>
+      <p>Tooling is the easy part. Adoption depends on how much friction teams feel: fast pipelines, few false positives, and clear ownership of findings. A small number of well-tuned checks that teams trust beats a long list of noisy ones.</p>
+    </section>
+
+    <p class="back"><a href="/#work">← Back to selected work</a></p>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© 2026 Thu Nguyen · Static site, no trackers, no third-party scripts.</p>
+  </footer>
+</body>
+</html>
